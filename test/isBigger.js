@@ -1,7 +1,6 @@
 // import { tryCatch } from '@magic/test'
 
 import { isBigger } from '../src/length.js'
-
 import { comparisons, smallerComparisons } from './.data/comparisons.js'
 
 export default [

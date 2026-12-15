@@ -1,9 +1,9 @@
 import error from '@magic/error'
 import is from '@magic/types'
 
+import { isSemver } from './isSemver.js'
 import { parse } from './parse.js'
 import { serialize } from './serialize.js'
-import { isSemver } from './isSemver.js'
 
 const libName = '@magic/semver.bump'
 

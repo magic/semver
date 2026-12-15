@@ -1,7 +1,6 @@
 import { is, tryCatch } from '@magic/test'
 
 import { serialize } from '../src/serialize.js'
-
 import { versions } from './.data/versions.js'
 
 const serializerTests = Object.entries(versions).map(([version, obj]) => ({

@@ -1,7 +1,7 @@
 import is from '@magic/types'
 
-import { parse } from './parse.js'
 import { isSemver } from './isSemver.js'
+import { parse } from './parse.js'
 
 /**
  *

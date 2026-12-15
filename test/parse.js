@@ -1,7 +1,6 @@
 import { is, tryCatch } from '@magic/test'
 
 import { parse } from '../src/parse.js'
-
 import { versions } from './.data/versions.js'
 
 const parserTests = Object.entries(versions).map(([version, obj]) => ({

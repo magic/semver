@@ -1,4 +1,5 @@
 import is from '@magic/types'
+
 import { parse } from './parse.js'
 import { serialize } from './serialize.js'
 

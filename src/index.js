@@ -1,6 +1,6 @@
 import { bump as b } from './bump.js'
-import { isBigger as isB, isSmaller as isS } from './length.js'
 import { isSemver as is } from './isSemver.js'
+import { isBigger as isB, isSmaller as isS } from './length.js'
 import { parse as p } from './parse.js'
 import { serialize as s } from './serialize.js'
 

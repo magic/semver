@@ -1,7 +1,6 @@
 // import { tryCatch } from '@magic/test'
 
 import { isSemver } from '../src/isSemver.js'
-
 import { versions, broken } from './.data/versions.js'
 
 export default [
