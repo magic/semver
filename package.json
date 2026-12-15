@@ -1,6 +1,6 @@
 {
   "name": "@magic/semver",
-  "version": "0.0.23",
+  "version": "0.0.24",
   "description": "semantic version parsing and serialization.",
   "homepage": "https://magic.github.io/semver",
   "bugs": {
